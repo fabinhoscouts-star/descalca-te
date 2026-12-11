@@ -1,4 +1,4 @@
-const APP_VERSION = "1.0.0-rc10";
+const APP_VERSION = "1.0.0-rc11";
 const QR_IMAGE_URL = "https://quickchart.io/qr?text=https%3A%2F%2Fdescalca-te.fabinhoscouts.workers.dev%2F&size=500&margin=2&ecLevel=H";
 let deferredInstallPrompt = null;
 window.addEventListener("beforeinstallprompt", event => { event.preventDefault(); deferredInstallPrompt = event; });
@@ -53,6 +53,11 @@ function renderInstitutionalGallery(section){
   ["galeria-29.jpeg","Publicação sobre Madre Trindade Carreras"]
  ];
  return `<section class="content-card institutional-gallery"><span class="pill">Galeria institucional</span><h2>Uma missão vivida em comunidade</h2><p>Imagens disponibilizadas pela Congregação para apresentar a sua vida, espiritualidade e missão. As legendas descrevem o conteúdo visível e não identificam pessoas.</p><div class="photo-grid">${items.map(([src,alt])=>`<figure><img loading="lazy" src="${src}" alt="${alt}"><figcaption>${alt}</figcaption></figure>`).join("")}</div><p class="muted">Imagens provenientes do documento «Galeria com fotos para enriquecer a aplicação», disponibilizado para este projecto.</p></section>`;
+}
+
+
+function renderOfficialLinks(){
+ return `<section class="content-card official-links"><span class="pill">Canais oficiais</span><h2>Continua a conhecer a Congregação</h2><p>Consulta os canais institucionais para conhecer melhor a sua história, a missão e as actividades.</p><div class="actions"><a class="primary" href="https://www.esclavasdelaeucaristia.org/pt/origem-y-actualidade/" target="_blank" rel="noopener noreferrer">Origem e actualidade</a><a class="secondary" href="https://www.facebook.com/esclavas.delaeucaristia" target="_blank" rel="noopener noreferrer">Facebook da Congregação</a></div><p class="muted">Os links abrem os canais oficiais fora da aplicação e necessitam de ligação à Internet.</p></section>`;
 }
 
 // Armazenamento local: todas as operações são protegidas contra bloqueios e erros de quota.
@@ -112,7 +117,7 @@ function openArea(id){
  </div>
  <div class="content-card"><h3>Por onde podes começar?</h3><p>Escolhe um tema. Podes avançar ao teu ritmo e regressar sempre que quiseres. Guarda nos favoritos os temas a que desejas voltar.</p></div>
  ${a.topics.map((t,i)=>`<article class="content-card"><span class="pill">Tema ${i+1}</span><h3>${t}</h3><p>${topicDescription(a.id,t)}</p><div class="actions"><button class="primary" data-topic="${a.id}|${i}">Explorar</button><button class="secondary" data-favorite="${a.id}|${i}" aria-pressed="${isFavorite(a.id,i)}">${isFavorite(a.id,i)?"★ Guardado":"☆ Guardar"}</button></div></article>`).join("")}
- ${a.id==="congregacao"||a.id==="caminha"?renderInstitutionalGallery(a.id):""}
+ ${a.id==="congregacao"||a.id==="caminha"?renderInstitutionalGallery(a.id)+renderOfficialLinks():""}
  `;
  showScreen("areaScreen");updateNav(a.id);
 }
