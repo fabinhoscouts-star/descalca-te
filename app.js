@@ -47,7 +47,7 @@ function renderInstitutionalGallery(section){
   ["galeria-28.jpeg","Celebração de entrega e consagração"],
   ["galeria-29.jpeg","Publicação sobre Madre Trindade Carreras"]
  ];
- return `<section class="content-card institutional-gallery"><span class="pill">Galeria institucional</span><h2>Uma missão vivida em comunidade</h2><p>Imagens disponibilizadas pela Congregação para apresentar a sua vida, espiritualidade e missão. As legendas descrevem o conteúdo visível e não identificam pessoas.</p><div class="photo-grid">${items.map(([src,alt])=>`<figure><img loading="lazy" src="assets/institucional/${src}" alt="${alt}"><figcaption>${alt}</figcaption></figure>`).join("")}</div><p class="muted">Imagens provenientes do documento «Galeria com fotos para enriquecer a aplicação», disponibilizado para este projecto.</p></section>`;
+ return `<section class="content-card institutional-gallery"><span class="pill">Galeria institucional</span><h2>Uma missão vivida em comunidade</h2><p>Imagens disponibilizadas pela Congregação para apresentar a sua vida, espiritualidade e missão. As legendas descrevem o conteúdo visível e não identificam pessoas.</p><div class="photo-grid">${items.map(([src,alt])=>`<figure><img loading="lazy" src="${src}" alt="${alt}"><figcaption>${alt}</figcaption></figure>`).join("")}</div><p class="muted">Imagens provenientes do documento «Galeria com fotos para enriquecer a aplicação», disponibilizado para este projecto.</p></section>`;
 }
 
 // Armazenamento local: todas as operações são protegidas contra bloqueios e erros de quota.
