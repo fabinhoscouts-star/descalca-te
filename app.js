@@ -1,4 +1,4 @@
-const APP_VERSION = "1.0.0-rc11";
+const APP_VERSION = "1.0.0-rc12";
 const QR_IMAGE_URL = "https://quickchart.io/qr?text=https%3A%2F%2Fdescalca-te.fabinhoscouts.workers.dev%2F&size=500&margin=2&ecLevel=H";
 let deferredInstallPrompt = null;
 window.addEventListener("beforeinstallprompt", event => { event.preventDefault(); deferredInstallPrompt = event; });
@@ -116,8 +116,9 @@ function openArea(id){
   <h1>${a.title}</h1><p>${a.intro}</p>
  </div>
  <div class="content-card"><h3>Por onde podes começar?</h3><p>Escolhe um tema. Podes avançar ao teu ritmo e regressar sempre que quiseres. Guarda nos favoritos os temas a que desejas voltar.</p></div>
+ ${a.id==="congregacao"||a.id==="caminha"?renderOfficialLinks():""}
  ${a.topics.map((t,i)=>`<article class="content-card"><span class="pill">Tema ${i+1}</span><h3>${t}</h3><p>${topicDescription(a.id,t)}</p><div class="actions"><button class="primary" data-topic="${a.id}|${i}">Explorar</button><button class="secondary" data-favorite="${a.id}|${i}" aria-pressed="${isFavorite(a.id,i)}">${isFavorite(a.id,i)?"★ Guardado":"☆ Guardar"}</button></div></article>`).join("")}
- ${a.id==="congregacao"||a.id==="caminha"?renderInstitutionalGallery(a.id)+renderOfficialLinks():""}
+ ${a.id==="congregacao"||a.id==="caminha"?renderInstitutionalGallery(a.id):""}
  `;
  showScreen("areaScreen");updateNav(a.id);
 }
