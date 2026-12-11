@@ -1,12 +1,14 @@
 "use strict";
 const CACHE_PREFIX = "descalca-te-";
-const CACHE_NAME = CACHE_PREFIX + "v1-rc3";
+const CACHE_NAME = CACHE_PREFIX + "v1-rc4";
 const APP_ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./manifest.webmanifest",
+  "./hero-pe-caminho.svg",
+  "./qr-acesso.svg",
   "./CONTEUDOS-COMPLEMENTARES.json",
   "./SITUACOES-E-SE-FOSSE-CONTIGO.json",
   "./AUTOCONHECIMENTO-12-PERGUNTAS.json",
