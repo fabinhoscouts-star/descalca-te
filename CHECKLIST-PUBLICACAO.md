@@ -20,6 +20,10 @@
 ## Tecnologia e segurança
 - [x] Corrigir no código os caminhos das imagens, ícones e fontes para corresponderem à organização actual do repositório.
 - [ ] Confirmar em navegador que todos os recursos corrigidos carregam sem erros.
+- [x] Separar o texto de acolhimento em duas linhas.
+- [x] Substituir a imagem inicial por uma ilustração de pé descalço num caminho.
+- [x] Criar QR Code para o endereço público e incluí-lo na aplicação.
+- [x] Acrescentar instruções e botão de instalação PWA; validação prática ainda pendente.
 - [ ] Decidir se a primeira publicação continuará sem contas e sem sincronização.
 - [ ] Se existir área administrativa remota, implementar servidor, autenticação, autorização, registos e gestão segura; não usar palavra-passe local como substituto.
 - [ ] Configurar domínio e HTTPS.
