@@ -1,4 +1,4 @@
-const APP_VERSION = "1.0.0-rc6";
+const APP_VERSION = "1.0.0-rc7";
 const QR_IMAGE_URL = "https://quickchart.io/qr?text=https%3A%2F%2Fdescalca-te.fabinhoscouts.workers.dev%2F&size=500&margin=2&ecLevel=H";
 let deferredInstallPrompt = null;
 window.addEventListener("beforeinstallprompt", event => { event.preventDefault(); deferredInstallPrompt = event; });
