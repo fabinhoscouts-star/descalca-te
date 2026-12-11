@@ -1,17 +1,23 @@
-# Descalça-te — versão 1.0.0-rc3
+# Descalça-te — versão 1.0.0-rc4
 
 **Lema:** Deixa Deus entrar…  
 **Instituição:** Irmãs Escravas da Santíssima Eucaristia e da Mãe de Deus  
 **Público principal:** jovens dos 14 aos 20 anos  
 **Estado:** candidata a teste institucional e piloto controlado; ainda não é lançamento público.
 
-## Revisão rc3
+## Revisão rc4
+
+- texto de acolhimento da página inicial dividido em duas linhas para melhorar a leitura;
+- imagem principal substituída por uma ilustração de um pé descalço num caminho;
+- QR Code estático incluído para abrir o endereço público da aplicação;
+- opção de instalação PWA apresentada nas Definições, com instruções para navegadores sem instalação automática;
+- cache do service worker actualizada para rc4 e novos recursos incluídos.
 Nesta revisão foram corrigidos os caminhos dos recursos depois de se confirmar que os ficheiros estão na raiz do repositório:
 - imagens institucionais: `galeria-01.jpeg` a `galeria-29.jpeg`;
 - ícones PWA: `emblema-192.png` e `emblema-512.png`;
 - fontes: `Inter-Regular.otf`, `Inter-Bold.otf` e `Inter-ExtraBold.otf`.
 
-Foram actualizados `index.html`, `styles.css`, `app.js`, `manifest.webmanifest` e `sw.js`. A cache do service worker passou para rc3 para forçar a renovação dos recursos guardados.
+Foram actualizados `index.html`, `styles.css`, `app.js`, `manifest.webmanifest` e `sw.js`. A cache do service worker passou para rc4 para forçar a renovação dos recursos guardados.
 
 ## Estrutura actual
 Os ficheiros principais e os recursos visuais encontram-se na raiz do repositório:
