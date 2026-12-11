@@ -1,6 +1,6 @@
 "use strict";
 const CACHE_PREFIX = "descalca-te-";
-const CACHE_NAME = CACHE_PREFIX + "v1-rc2";
+const CACHE_NAME = CACHE_PREFIX + "v1-rc3";
 const APP_ASSETS = [
   "./",
   "./index.html",
