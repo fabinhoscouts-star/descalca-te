@@ -1,6 +1,8 @@
-# Roteiro de testes — Descalça-te 1.0.0-rc2
+# Roteiro de testes — Descalça-te 1.0.0-rc3
 
 ## Preparação
+- [ ] Confirmar que o alojamento publica a raiz do repositório, sem subpasta adicional.
+- [ ] Confirmar que os ficheiros de imagem, fontes e ícones estão disponíveis nos caminhos da raiz.
 - [ ] Extrair o ZIP integralmente.
 - [ ] Servir por HTTPS ou localhost (não usar `file://` para validar PWA).
 - [ ] Confirmar que o emblema aparece no cabeçalho e o ícone no ecrã inicial.
