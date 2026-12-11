@@ -1,4 +1,4 @@
-# Roteiro de testes — Descalça-te 1.0.0-rc3
+# Roteiro de testes — Descalça-te 1.0.0-rc4
 
 ## Preparação
 - [ ] Confirmar que o alojamento publica a raiz do repositório, sem subpasta adicional.
@@ -6,6 +6,9 @@
 - [ ] Extrair o ZIP integralmente.
 - [ ] Servir por HTTPS ou localhost (não usar `file://` para validar PWA).
 - [ ] Confirmar que o emblema aparece no cabeçalho e o ícone no ecrã inicial.
+- [ ] Confirmar que a ilustração do pé descalço e caminho aparece correctamente.
+- [ ] Confirmar que o QR Code abre o endereço público correcto.
+- [ ] Testar o botão de instalação PWA e as instruções manuais em Android/iOS.
 - [ ] Confirmar carregamento de todas as fotografias da galeria.
 
 ## Navegação e conteúdos
