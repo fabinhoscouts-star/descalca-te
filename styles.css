@@ -1,6 +1,6 @@
-@font-face{font-family:"Inter";src:url("./fonts/Inter-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Inter";src:url("./fonts/Inter-Bold.otf") format("opentype");font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:"Inter";src:url("./fonts/Inter-ExtraBold.otf") format("opentype");font-weight:800 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("./Inter-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("./Inter-Bold.otf") format("opentype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("./Inter-ExtraBold.otf") format("opentype");font-weight:800 900;font-style:normal;font-display:swap}
 
 :root{
  --ivory:#F8F5EF;--coral:#E58A70;--terracotta:#C98268;--pink:#E9B8B7;
