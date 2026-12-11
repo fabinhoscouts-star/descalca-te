@@ -1,0 +1,27 @@
+{
+  "versao": "1.0.0-rc1",
+  "referencia_biblica_preferencial": "https://biblia.capuchinhos.org/",
+  "nota": "Os conteúdos da versão 1.0.0-rc1 estão integrados no app.js e nos ficheiros JSON complementares. As referências bíblicas remetem para consulta na Bíblia dos Capuchinhos; não se reproduzem passagens integrais.",
+  "estado": "Mapa de referências integrado; conteúdos formativos integrais ainda por importar e validar.",
+  "principio": "As referências acompanham os temas; não substituem a leitura da passagem nem o conteúdo integral aprovado.",
+  "versao_integracao": "1.0.0-rc1",
+  "areas_com_conteudo_estruturado": [
+    "Quem sou eu?",
+    "Descobre a tua vocação"
+  ],
+  "nota_versao": "Actualização técnica v0.7; esta alteração não significa que todos os conteúdos integrais tenham sido importados ou validados.",
+  "estado_integracao": {
+    "entrada": "3 temas estruturados",
+    "quem_sou_eu": "6 temas estruturados",
+    "vocacao": "7 temas estruturados",
+    "congregacao": "7 temas estruturados com fontes institucionais",
+    "desafia_te": "12 entradas: 12 experiências principais, 15 situações completas e 6 dinâmicas presenciais",
+    "encontra_te_com_deus": "7 temas estruturados com orações",
+    "caminha_connosco": "6 temas estruturados"
+  },
+  "jogo_autoconhecimento": "12 perguntas: 3 talentos, 3 qualidades, 3 valores, 3 fragilidades; sem classificação pessoal.",
+  "jogo_pierre": "7 capítulos alinhados com a narrativa-base A VOCAÇÃO.pptx.",
+  "jogo_situacoes": "15 situações com 3 opções, consequências, passagem bíblica e reflexão.",
+  "dinamicas_presenciais": 6,
+  "total_entradas_navegaveis": 48
+}

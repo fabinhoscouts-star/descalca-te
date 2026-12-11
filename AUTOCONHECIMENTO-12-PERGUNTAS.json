@@ -1,0 +1,158 @@
+[
+  {
+    "title": "Aquilo em que sou bom",
+    "category": "Os meus talentos",
+    "q": "Quando participas numa actividade com outras pessoas, em que aspecto sentes que podes dar um contributo especial?",
+    "opts": [
+      "Gosto de organizar, orientar e tomar iniciativas.",
+      "Tenho facilidade em escutar, aconselhar e ajudar os outros.",
+      "Gosto de criar, desenhar, cantar, jogar ou experimentar coisas novas."
+    ],
+    "verse": "1 Pedro 4,10",
+    "reflection": "Cada pessoa recebeu dons que pode colocar ao serviço dos outros. Os talentos não servem apenas para benefício próprio, mas também para contribuir para a comunidade.",
+    "think": "Que capacidade tua poderia ser mais útil aos outros?"
+  },
+  {
+    "title": "Um talento por descobrir",
+    "category": "Os meus talentos",
+    "q": "Se tivesses a oportunidade de aprender algo novo, o que mais gostarias de desenvolver?",
+    "opts": [
+      "Comunicar melhor, falar em público e expressar as minhas ideias.",
+      "Desenvolver capacidades artísticas, desportivas ou tecnológicas.",
+      "Aprender a cuidar, acompanhar e compreender melhor as pessoas."
+    ],
+    "verse": "Mateus 25,14-30",
+    "reflection": "A parábola dos talentos mostra a importância de desenvolver aquilo que nos foi confiado. Não basta reconhecer as capacidades; é preciso trabalhar para que possam crescer.",
+    "think": "Existe alguma capacidade que tens deixado de lado por falta de coragem ou oportunidade?"
+  },
+  {
+    "title": "O meu contributo",
+    "category": "Os meus talentos",
+    "q": "Quando alguém precisa de ajuda, qual é a tua maneira mais natural de contribuir?",
+    "opts": [
+      "Procuro encontrar soluções e resolver o problema.",
+      "Escuto a pessoa e procuro dar-lhe apoio.",
+      "Disponibilizo-me para realizar tarefas e ajudar na prática."
+    ],
+    "verse": "Romanos 12,6-8",
+    "reflection": "São Paulo apresenta diferentes dons e maneiras de servir. Nem todos fazem as mesmas coisas, mas cada pessoa pode contribuir para o bem comum.",
+    "think": "Reconheces o valor daquilo que fazes, mesmo quando ninguém te elogia?"
+  },
+  {
+    "title": "A maneira como me relaciono",
+    "category": "As minhas qualidades",
+    "q": "Quando estás com outras pessoas, qual destas características melhor te representa?",
+    "opts": [
+      "Sou alegre, gosto de conversar e transmitir boa disposição.",
+      "Sou tranquilo, paciente e gosto de escutar.",
+      "Sou disponível, gosto de ajudar e estar presente quando precisam de mim."
+    ],
+    "verse": "Gálatas 5,22-23",
+    "reflection": "O fruto do Espírito manifesta-se em atitudes como amor, alegria, paz, paciência, bondade e domínio de si.",
+    "think": "Qual destas qualidades gostarias de cultivar ainda mais?"
+  },
+  {
+    "title": "O que os outros encontram em mim?",
+    "category": "As minhas qualidades",
+    "q": "Quando um amigo passa por um momento difícil, o que provavelmente encontrará em ti?",
+    "opts": [
+      "Alguém que tenta animá-lo e ajudá-lo a ver o lado positivo.",
+      "Alguém que sabe escutar sem julgar.",
+      "Alguém que procura ajudar a encontrar uma solução."
+    ],
+    "verse": "Romanos 12,15",
+    "reflection": "A capacidade de estar próximo dos outros exige atenção, empatia e disponibilidade.",
+    "think": "Sabes estar presente quando alguém precisa de ti, mesmo sem teres uma solução?"
+  },
+  {
+    "title": "Uma qualidade que preciso de reconhecer",
+    "category": "As minhas qualidades",
+    "q": "Quando recebes uma crítica sobre o teu comportamento, como costumas reagir?",
+    "opts": [
+      "Fico incomodado e tenho dificuldade em aceitar.",
+      "Tento perceber se existe alguma verdade naquilo que me disseram.",
+      "Procuro conversar e compreender o motivo da crítica."
+    ],
+    "verse": "Provérbios 12,1",
+    "reflection": "O livro dos Provérbios valoriza a capacidade de aceitar a correcção e aprender com ela.",
+    "think": "Consegues reconhecer que também tens aspectos a melhorar sem deixar de valorizar quem és?"
+  },
+  {
+    "title": "O que não quero perder?",
+    "category": "Os meus valores",
+    "q": "Se tivesses de escolher algo que consideras essencial para a tua vida, o que escolherias?",
+    "opts": [
+      "A minha família e as pessoas que amo.",
+      "A minha liberdade para decidir e construir o meu futuro.",
+      "A minha fé, os meus princípios e aquilo em que acredito."
+    ],
+    "verse": "Mateus 6,21",
+    "reflection": "Aquilo a que damos mais valor revela muito sobre as nossas prioridades e sobre a maneira como orientamos a vida.",
+    "think": "As tuas escolhas diárias mostram aquilo que realmente consideras importante?"
+  },
+  {
+    "title": "A verdade ou a vantagem?",
+    "category": "Os meus valores",
+    "q": "Estás numa situação em que podes conseguir uma vantagem pessoal, mas para isso terias de esconder a verdade. O que tem mais peso para ti?",
+    "opts": [
+      "Conseguir aquilo que preciso, mesmo que tenha de esconder alguma coisa.",
+      "Agir com honestidade, mesmo que isso me custe uma oportunidade.",
+      "Procurar outra solução que não prejudique ninguém."
+    ],
+    "verse": "Provérbios 11,3",
+    "reflection": "A integridade orienta as decisões de quem procura viver com rectidão. Os valores tornam-se verdadeiros quando são colocados em prática, sobretudo nos momentos difíceis.",
+    "think": "Os teus princípios mantêm-se quando tens algo a perder?"
+  },
+  {
+    "title": "Aquilo que orienta as minhas decisões",
+    "category": "Os meus valores",
+    "q": "Quando tens de tomar uma decisão importante, em que costumas apoiar-te?",
+    "opts": [
+      "Naquilo que os meus amigos e as pessoas próximas pensam.",
+      "Naquilo que me parece mais vantajoso naquele momento.",
+      "Nos meus princípios, na reflexão e nos conselhos de pessoas de confiança."
+    ],
+    "verse": "Salmo 119,105",
+    "reflection": "A Palavra de Deus pode ajudar a iluminar as decisões e a orientar a vida, sem retirar à pessoa a responsabilidade de escolher.",
+    "think": "Tens princípios que te ajudam a decidir mesmo quando os outros pensam de maneira diferente?"
+  },
+  {
+    "title": "Aquilo que me custa enfrentar",
+    "category": "As minhas fragilidades",
+    "q": "Qual destas situações representa uma dificuldade que reconheces em ti?",
+    "opts": [
+      "Tenho dificuldade em controlar o nervosismo e as minhas emoções.",
+      "Tenho dificuldade em acreditar nas minhas capacidades.",
+      "Tenho dificuldade em manter a concentração e cumprir aquilo que começo."
+    ],
+    "verse": "2 Coríntios 12,9",
+    "reflection": "Reconhecer as próprias limitações não significa desistir. Também podemos encontrar força para crescer através da fé, da ajuda dos outros e do nosso esforço.",
+    "think": "Qual é o primeiro passo que poderias dar para trabalhar esta dificuldade?"
+  },
+  {
+    "title": "Quando erro",
+    "category": "As minhas fragilidades",
+    "q": "Quando percebes que cometeste um erro, o que acontece normalmente?",
+    "opts": [
+      "Procuro justificar-me para não assumir a responsabilidade.",
+      "Reconheço o erro, embora por vezes me custe pedir desculpa.",
+      "Fico a pensar muito no erro e tenho dificuldade em seguir em frente."
+    ],
+    "verse": "1 João 1,9",
+    "reflection": "A passagem recorda que podemos reconhecer os nossos pecados e confiar no perdão de Deus. Admitir que errámos exige humildade. O importante é não permanecer preso ao erro, mas procurar reparar o que for possível e mudar de atitude.",
+    "think": "O que te impede de reconhecer os teus erros e pedir desculpa?"
+  },
+  {
+    "title": "O que preciso de mudar?",
+    "category": "As minhas fragilidades",
+    "q": "Se pudesses trabalhar uma característica tua neste momento, qual seria?",
+    "opts": [
+      "Ser mais paciente e aprender a controlar as minhas reacções.",
+      "Ter mais confiança em mim e não desistir facilmente.",
+      "Ser mais organizado, responsável e constante nos meus compromissos."
+    ],
+    "verse": "Filipenses 1,6",
+    "reflection": "São Paulo recorda a confiança de que Deus continuará a realizar a sua obra naqueles que chamou. O crescimento pessoal não acontece de um dia para o outro. Exige vontade, perseverança e disponibilidade para aprender.",
+    "think": "Que atitude concreta podes começar a mudar já hoje?"
+  }
+]

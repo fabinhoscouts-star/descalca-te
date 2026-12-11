@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Uma discussão em casa",
+    "category": "Família",
+    "story": "Tiveste um dia difícil e, ao chegares a casa, um familiar chama-te à atenção por algo que fizeste. Sentes que não está a compreender o teu lado e a conversa começa a ficar mais séria.",
+    "options": [
+      "Responder da mesma maneira, porque também tenho direito de me defender.",
+      "Procurar manter a calma e explicar o meu lado, mesmo estando magoado.",
+      "Sair da conversa e não voltar a falar sobre o assunto."
+    ],
+    "best": 1,
+    "outcome": "O diálogo pode ajudar a esclarecer o problema e a compreender melhor os dois lados. Não significa concordar com tudo, mas procurar resolver o conflito com respeito.",
+    "scripture": "Efésios 4,26-27",
+    "reflection": "Quando alguém te chama à atenção, consegues escutar antes de responder?"
+  },
+  {
+    "title": "A responsabilidade em casa",
+    "category": "Família",
+    "story": "Os teus pais ou responsáveis pedem-te ajuda numa tarefa doméstica, mas tens outros planos: queres sair com os amigos ou ficar no telemóvel. Achas que já tens demasiadas responsabilidades.",
+    "options": [
+      "Recusar, porque também preciso de tempo para mim.",
+      "Ajudar primeiro e organizar o meu tempo para cumprir os outros planos.",
+      "Fazer a tarefa rapidamente, sem me preocupar muito com a qualidade."
+    ],
+    "best": 1,
+    "outcome": "Mostras que sabes conciliar os teus interesses com as necessidades da família. A responsabilidade também se aprende nas pequenas tarefas do dia a dia.",
+    "scripture": "Gálatas 6,2",
+    "reflection": "Costumas ajudar em casa por iniciativa própria ou apenas quando te pedem?"
+  },
+  {
+    "title": "Uma escolha que a família não aceita",
+    "category": "Família",
+    "story": "Tens um sonho ou um projecto para o teu futuro, mas a tua família pensa de maneira diferente e insiste que deves seguir outro caminho. Começas a sentir que ninguém respeita a tua vontade.",
+    "options": [
+      "Seguir o meu sonho sem dar explicações a ninguém.",
+      "Conversar com a família, explicar os meus motivos e escutar as suas preocupações.",
+      "Desistir do meu projecto para evitar conflitos."
+    ],
+    "best": 1,
+    "outcome": "A conversa pode ajudar a construir confiança e a encontrar um caminho mais consciente. Nem sempre haverá acordo imediato, mas escutar e explicar são passos importantes.",
+    "scripture": "Provérbios 15,22",
+    "reflection": "Sabes escutar os conselhos da tua família sem deixar de assumir as tuas próprias decisões?"
+  },
+  {
+    "title": "Fazer parte do grupo",
+    "category": "Amizades",
+    "story": "Estás com um grupo de amigos e alguém começa a gozar com um colega que não está presente. Todos riem e esperam que também participes para não ficares de fora.",
+    "options": [
+      "Participar nas brincadeiras para não ser excluído.",
+      "Não participar e mostrar que não acho correcto humilhar alguém.",
+      "Ficar calado e deixar que os outros continuem."
+    ],
+    "best": 1,
+    "outcome": "Mostras que a amizade e a diversão não devem depender da humilhação dos outros. A tua atitude pode também levar os amigos a repensarem o comportamento.",
+    "scripture": "Mateus 7,12",
+    "reflection": "Até que ponto estás disposto a contrariar o grupo quando sabes que algo não está certo?"
+  },
+  {
+    "title": "Um amigo precisa de ajuda",
+    "category": "Amizades",
+    "story": "Um amigo teu está a passar por um momento difícil, mas começou a afastar-se de todos. Percebes que precisa de ajuda, embora ele diga que está tudo bem.",
+    "options": [
+      "Respeitar o seu espaço e não voltar a perguntar sobre o assunto.",
+      "Procurar conversar, mostrar disponibilidade e ajudá-lo a encontrar apoio se necessário.",
+      "Contar aos outros amigos para que todos saibam o que está a acontecer."
+    ],
+    "best": 1,
+    "outcome": "O teu amigo pode sentir que não está sozinho. Se a situação for grave, procurar ajuda de um adulto de confiança ou de um profissional pode fazer diferença.",
+    "scripture": "Sirácida 6,14",
+    "reflection": "Que tipo de amigo és quando alguém deixa de estar bem?"
+  },
+  {
+    "title": "Uma amizade e uma escolha errada",
+    "category": "Amizades",
+    "story": "Um amigo pede-te que mintas por ele para o ajudar a escapar de uma situação complicada. Sabes que a mentira pode prejudicar outra pessoa, mas não queres perder a amizade.",
+    "options": [
+      "Mentir, porque um amigo deve estar sempre ao lado do outro.",
+      "Recusar a mentira e aconselhá-lo a assumir a responsabilidade.",
+      "Não dizer nada, deixando que a situação se resolva sozinha."
+    ],
+    "best": 1,
+    "outcome": "A tua atitude pode ser difícil de aceitar para o teu amigo, mas ajuda-o a enfrentar as consequências e mostra que a amizade também exige verdade.",
+    "scripture": "Efésios 4,25",
+    "reflection": "Consegues dizer a verdade a um amigo, mesmo quando sabes que ele pode ficar chateado?"
+  },
+  {
+    "title": "A oportunidade de copiar",
+    "category": "Escola e futuro",
+    "story": "Durante um teste, percebes que um colega tem as respostas e oferece-te a possibilidade de copiares. Não estudaste o suficiente e tens medo de tirar uma nota negativa.",
+    "options": [
+      "Copiar algumas respostas para garantir uma nota positiva.",
+      "Fazer o teste com aquilo que sei e assumir o resultado.",
+      "Copiar agora e prometer que vou estudar melhor da próxima vez."
+    ],
+    "best": 1,
+    "outcome": "Talvez não tenhas a nota desejada, mas reconheces os teus limites e identificas o que precisas de melhorar.",
+    "scripture": "Provérbios 10,9",
+    "reflection": "Preferes uma boa nota obtida sem honestidade ou um resultado mais baixo que represente o teu verdadeiro esforço?"
+  },
+  {
+    "title": "O peso de um fracasso",
+    "category": "Escola e futuro",
+    "story": "Estudaste para um exame, mas o resultado foi muito inferior ao que esperavas. Começas a pensar que não tens capacidade para alcançar os teus objectivos e sentes vontade de desistir.",
+    "options": [
+      "Desistir, porque talvez não tenha capacidade para continuar.",
+      "Procurar perceber onde falhei e preparar-me melhor para a próxima oportunidade.",
+      "Culpar o professor e dizer que o resultado foi injusto."
+    ],
+    "best": 1,
+    "outcome": "Transformas a dificuldade numa oportunidade de aprendizagem. Reconhecer os erros permite melhorar e preparar novas tentativas.",
+    "scripture": "Filipenses 3,13-14",
+    "reflection": "Quando falhas, procuras aprender com o erro ou deixas que ele determine o que pensas sobre ti?"
+  },
+  {
+    "title": "O futuro e as escolhas",
+    "category": "Escola e futuro",
+    "story": "Tens de escolher um curso ou uma profissão. Os teus amigos já sabem o que querem fazer e começam a pressionar-te para seguires o mesmo caminho, embora ainda tenhas dúvidas sobre o teu futuro.",
+    "options": [
+      "Escolher o mesmo curso dos meus amigos para não ficar sozinho.",
+      "Conhecer melhor as minhas capacidades, interesses e possibilidades antes de decidir.",
+      "Escolher o curso que parece dar mais dinheiro, sem pensar noutras questões."
+    ],
+    "best": 1,
+    "outcome": "Dás espaço a uma decisão mais consciente. Procurar informação, conversar com pessoas experientes e conhecer as tuas capacidades pode ajudar-te a escolher.",
+    "scripture": "Lucas 14,28",
+    "reflection": "Estás a construir o teu futuro com consciência ou apenas a seguir as escolhas de quem está à tua volta?"
+  },
+  {
+    "title": "Alguém precisa de ajuda",
+    "category": "Sociedade",
+    "story": "No caminho para casa, encontras uma pessoa em situação de pobreza a pedir ajuda. Tens pouco dinheiro contigo e também tens as tuas próprias necessidades.",
+    "options": [
+      "Ignorar a pessoa, porque também tenho os meus problemas.",
+      "Procurar ajudar dentro das minhas possibilidades, com respeito e atenção.",
+      "Dar dinheiro sem procurar perceber se existe outra forma de ajudar."
+    ],
+    "best": 1,
+    "outcome": "Reconheces a dignidade da pessoa e procuras uma ajuda possível. Às vezes, escutar, orientar ou encaminhar para uma instituição também é uma forma de solidariedade.",
+    "scripture": "Mateus 25,35-40",
+    "reflection": "Quando encontras alguém em necessidade, procuras ver uma pessoa ou apenas alguém a pedir ajuda?"
+  },
+  {
+    "title": "Uma situação de violência",
+    "category": "Sociedade",
+    "story": "Estás na rua e presencias uma discussão que começa a transformar-se numa agressão. Algumas pessoas filmam a situação com os telemóveis, enquanto outras se afastam.",
+    "options": [
+      "Filmar e publicar nas redes sociais para mostrar o que aconteceu.",
+      "Procurar ajuda das autoridades ou de pessoas responsáveis, sem me colocar em perigo.",
+      "Entrar directamente na discussão para tentar separar os envolvidos."
+    ],
+    "best": 1,
+    "outcome": "Procuras uma resposta responsável e proteges a tua segurança e a dos outros. Chamar ajuda pode ser decisivo para evitar que a situação se agrave.",
+    "scripture": "Mateus 5,9",
+    "reflection": "Quando presencias uma injustiça ou violência, procuras ajudar ou limitas-te a observar?"
+  },
+  {
+    "title": "Uma injustiça diante de todos",
+    "category": "Sociedade",
+    "story": "Na tua comunidade, um jovem é acusado injustamente de algo que não fez. Sabes parte da verdade, mas tens receio de falar porque podes criar problemas com outras pessoas.",
+    "options": [
+      "Ficar em silêncio para evitar problemas.",
+      "Apresentar aquilo que sei com verdade e responsabilidade.",
+      "Defender o jovem publicamente, mesmo sem conhecer todos os factos."
+    ],
+    "best": 1,
+    "outcome": "Ajudas a esclarecer a situação sem inventar ou exagerar os factos. A verdade deve ser apresentada com prudência e responsabilidade.",
+    "scripture": "Provérbios 31,8-9",
+    "reflection": "Tens coragem de defender a verdade quando isso pode trazer dificuldades para ti?"
+  },
+  {
+    "title": "A fé diante dos amigos",
+    "category": "Vida cristã",
+    "story": "Estás com os teus amigos e alguém começa a fazer comentários negativos sobre a Igreja e a fé cristã. Sabes que és cristão, mas tens receio de manifestar aquilo em que acreditas.",
+    "options": [
+      "Ficar calado e esconder a minha fé para evitar comentários.",
+      "Respeitar as opiniões dos outros e falar da minha fé com serenidade, se houver abertura.",
+      "Responder com agressividade para defender a Igreja."
+    ],
+    "best": 1,
+    "outcome": "Dás testemunho da tua fé sem desrespeitar quem pensa de maneira diferente. O diálogo pode abrir espaço para uma compreensão mais profunda.",
+    "scripture": "1 Pedro 3,15",
+    "reflection": "A tua maneira de viver demonstra aquilo em que acreditas?"
+  },
+  {
+    "title": "O desafio de perdoar",
+    "category": "Vida cristã",
+    "story": "Uma pessoa de quem gostas magoou-te profundamente. Essa pessoa pede desculpa, mas ainda sentes raiva e dificuldade em voltar a confiar nela.",
+    "options": [
+      "Recusar o perdão, porque quem me magoou não merece outra oportunidade.",
+      "Procurar perdoar, dando tempo ao processo de recuperar a confiança.",
+      "Fingir que está tudo bem, mesmo continuando a guardar ressentimento."
+    ],
+    "best": 1,
+    "outcome": "Abres espaço para a reconciliação, sem ignorar a dor que sentiste. Perdoar não significa esquecer imediatamente, justificar o erro ou aceitar que ele se repita. Se houver violência ou abuso, procura protecção e apoio; não és obrigado a retomar uma relação insegura.",
+    "scripture": "Colossenses 3,13",
+    "reflection": "O que torna mais difícil perdoar alguém que te magoou?"
+  },
+  {
+    "title": "Entre a Igreja e outros compromissos",
+    "category": "Vida cristã",
+    "story": "É domingo e tens a possibilidade de participar na celebração da Eucaristia, mas os teus amigos convidam-te para uma actividade que acontece à mesma hora. Começas a pensar que podes deixar a Igreja para outro momento.",
+    "options": [
+      "Aceitar o convite dos amigos e deixar a participação na Igreja para outro dia.",
+      "Organizar os meus compromissos e procurar participar na Eucaristia, valorizando também os momentos com os amigos.",
+      "Ir à celebração apenas para cumprir uma obrigação, sem me preocupar com o seu significado."
+    ],
+    "best": 1,
+    "outcome": "Procuras dar lugar à tua fé sem deixar de valorizar as amizades. Organizar o tempo ajuda a viver os compromissos com maior consciência.",
+    "scripture": "Hebreus 10,24-25",
+    "reflection": "Que lugar ocupa Deus na organização do teu tempo e nas tuas escolhas?"
+  }
+]

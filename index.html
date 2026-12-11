@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F5EF">
+  <meta name="description" content="Descalça-te — Deixa Deus entrar. Um caminho de descoberta, oração e missão.">
+  <title>Descalça-te — Deixa Deus entrar…</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Descalça-te, início">
+      <span><strong>DESCALÇA-TE</strong><small>Deixa Deus entrar…</small></span>
+    </a>
+    <div class="header-actions">
+      <img class="emblem-image" src="assets/institucional/galeria-04.jpeg" alt="Emblema oficial da Congregação" title="Emblema oficial da Congregação">
+      <button class="icon-button" id="settingsOpen" aria-label="Abrir definições" title="Definições">⚙</button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <div id="storageNotice" class="storage-notice" role="status" aria-live="polite" hidden></div>
+    <section id="home" class="screen active">
+      <div class="hero">
+        <div class="hero-photo" role="img" aria-label="Semente a germinar na terra, imagem de esperança e crescimento">
+          <img src="assets/institucional/galeria-16.jpeg" alt="Uma semente colocada na terra, sinal de crescimento e esperança">
+        </div>
+        <p class="eyebrow">UM CAMINHO DE DESCOBERTA</p>
+        <h1>Descalça-te…</h1>
+        <p class="hero-copy">Há um caminho à tua espera. Pára, escuta e dá espaço a Deus na tua vida.</p>
+        <p class="charism-full">Nós, Escravas da Santíssima Eucaristia e da Mãe de Deus, vivemos a nossa consagração, adorando Jesus Cristo presente na Eucaristia e, iluminadas pelo exemplo maternal da Virgem de Maria, vivendo a missão apostólica que nos foi confiada a favor da Infância e da Juventude, especialmente da mais necessitada.</p>
+        <h2>Por onde queres começar?</h2>
+      </div>
+      <div class="area-grid" id="areaGrid"></div>
+      <div class="charism">
+        <span>LEMA DO CARISMA</span>
+        <strong>Consagração · Eucaristia · Maria · Missão</strong>
+      </div>
+    </section>
+
+    <section id="areaScreen" class="screen">
+      <button class="back-link" id="backHome">← Início</button>
+      <div id="areaContent"></div>
+    </section>
+
+    <section id="gameScreen" class="screen">
+      <button class="back-link" id="gameBack">← Voltar</button>
+      <div id="gameContent"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navegação principal">
+    <button data-nav="inicio" class="selected"><span>⌂</span>Início</button>
+    <button data-nav="jogos"><span>✦</span>Jogos</button>
+    <button data-nav="oracao"><span>♡</span>Oração</button>
+    <button data-nav="identidade"><span>✣</span>Identidade</button>
+    <button data-nav="perguntas"><span>?</span>Perguntas</button>
+  </nav>
+
+  <dialog id="settingsDialog" class="settings-dialog">
+    <div class="dialog-head">
+      <div><p class="eyebrow">DESCALÇA-TE</p><h2>Definições</h2></div>
+      <button class="icon-button" id="settingsClose" aria-label="Fechar">×</button>
+    </div>
+    <div class="settings-list">
+      <button data-setting="progress">O meu caminho <span>›</span></button>
+      <button data-setting="privacy">Privacidade e informação <span>›</span></button>
+      <button data-setting="share">Partilhar a aplicação <span>›</span></button>
+      <button data-setting="offline">Instalar e utilizar offline <span>›</span></button>
+      <button data-setting="admin">Área administrativa <span>🔒</span></button>
+    </div>
+    <div id="settingsDetail" class="settings-detail">
+      <p>Escolhe uma opção para consultar a informação.</p>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <span>LEMA DO CARISMA</span>
+    <p>Consagração · Eucaristia · Maria · Missão</p>
+    <small>Descalça-te — Deixa Deus entrar… · Versão de avaliação 1.0.0-rc2</small>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

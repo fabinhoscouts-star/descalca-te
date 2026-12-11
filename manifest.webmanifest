@@ -1,0 +1,35 @@
+{
+  "name": "Descalça-te — Deixa Deus entrar…",
+  "short_name": "Descalça-te",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#F8F5EF",
+  "theme_color": "#F8F5EF",
+  "description": "Um caminho de descoberta, oração e missão para jovens.",
+  "lang": "pt-PT",
+  "categories": [
+    "education",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/emblema-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/emblema-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "version": "1.0.0-rc2"
+}

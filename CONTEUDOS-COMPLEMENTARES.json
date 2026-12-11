@@ -1,0 +1,489 @@
+{
+  "entrada": [
+    {
+      "lead": "Antes de começares, permite-te chegar. Não precisas de ter respostas prontas nem de mostrar nada a ninguém.",
+      "body": "O nome «Descalça-te» recorda o gesto de Moisés diante da sarça ardente (Ex 3,5). É um convite a aproximar-te com respeito, atenção e disponibilidade. Aqui podes parar um pouco, reconhecer o que trazes contigo e abrir espaço para Deus. Cada pessoa chega com uma história diferente. Avança ao teu ritmo; podes saltar perguntas e regressar quando quiseres.",
+      "questions": [
+        "O que trago comigo neste momento?",
+        "O que gostaria de encontrar neste caminho?",
+        "Que preocupação posso deixar de lado durante alguns minutos?"
+      ],
+      "activity": "Uma pausa para chegar",
+      "steps": [
+        "Encontra um lugar onde possas estar com tranquilidade.",
+        "Respira lentamente e reconhece como te sentes, sem te julgares.",
+        "Lê Êxodo 3,1-6 e guarda a palavra que mais te chamou a atenção."
+      ],
+      "scripture": "Êxodo 3,1-6",
+      "prayer": "Senhor, ajuda-me a chegar com verdade. Ensina-me a escutar, a respeitar a minha história e a reconhecer a tua presença. Ámen."
+    },
+    {
+      "lead": "A aplicação está organizada em sete áreas. Podes explorá-las pela ordem que quiseres e escolher entre momentos individuais e propostas para realizar em grupo.",
+      "body": "Em «Quem sou eu?» encontras actividades de descoberta pessoal; em «Descobre a tua vocação» reflectes sobre liberdade e discernimento; em «Conhece a Congregação» descobres a identidade das Irmãs; em «Desafia-te» encontras jogos; em «Encontra-te com Deus» tens propostas de oração; e em «Caminha connosco» encontras informação para continuar. As respostas pessoais ficam guardadas no navegador deste dispositivo. Não introduzas dados íntimos ou informações que identifiquem outras pessoas.",
+      "questions": [
+        "Que área desperta mais a minha curiosidade?",
+        "Prefiro começar sozinho ou convidar alguém para uma actividade em grupo?",
+        "Que cuidados devo ter ao guardar uma reflexão num dispositivo partilhado?"
+      ],
+      "activity": "Escolher o meu ritmo",
+      "steps": [
+        "Explora os títulos das sete áreas.",
+        "Escolhe um tema que te interesse hoje.",
+        "Regressa à página inicial sempre que quiseres mudar de caminho."
+      ],
+      "scripture": "Salmo 119,105",
+      "prayer": "Deus, acompanha os meus passos e ajuda-me a usar este espaço com liberdade, responsabilidade e respeito. Ámen."
+    },
+    {
+      "lead": "O teu caminho não precisa de estar todo definido. Uma pergunta sincera pode ser um bom começo.",
+      "body": "A descoberta pessoal, a oração, o conhecimento da Igreja e o diálogo com pessoas de confiança podem ajudar-te a crescer. Não há pontuação espiritual nem resultado que determine a tua vocação. A aplicação é um apoio para pensar e aprender. As decisões importantes merecem tempo, liberdade e acompanhamento real.",
+      "questions": [
+        "Que pergunta gostaria de levar comigo?",
+        "Quem pode acompanhar-me sem decidir por mim?",
+        "Qual é um pequeno passo possível para hoje?"
+      ],
+      "activity": "O primeiro passo",
+      "steps": [
+        "Escolhe uma pergunta que gostarias de aprofundar.",
+        "Pensa numa pessoa de confiança com quem possas conversar.",
+        "Define um passo simples e realista."
+      ],
+      "scripture": "Lucas 24,13-35",
+      "prayer": "Jesus, caminha comigo. Quando tiver dúvidas, dá-me coragem para perguntar; quando precisar de ajuda, ensina-me a procurá-la. Ámen."
+    }
+  ],
+  "congregacao": [
+    {
+      "lead": "A história da Congregação nasceu da resposta de fé de Madre Trindade Carreras Hitos e de um grupo de Irmãs.",
+      "body": "A Congregação nasceu em Granada, Espanha, a 11 de Abril de 1925. Madre Trindade Carreras Hitos deixou o convento de Santo Antão com outras Irmãs para iniciar uma nova família religiosa dedicada à adoração eucarística e à educação cristã de crianças e jovens, especialmente os que viviam situações de maior necessidade. A aprovação pontifícia foi concedida pelo Papa Pio XII a 10 de Janeiro de 1949. A história continuou a crescer em diferentes países e comunidades.",
+      "questions": [
+        "Que atitude de Madre Trindade mais me chama a atenção?",
+        "O que pode levar alguém a iniciar uma missão nova?",
+        "Como podemos conhecer a história da Congregação através das Irmãs que vivem hoje esta missão?"
+      ],
+      "activity": "Uma história, muitos passos",
+      "steps": [
+        "Localiza Granada no mapa e identifica as datas de 1925 e 1949.",
+        "Lê a história de Madre Trindade no sítio oficial.",
+        "Escolhe uma pergunta para colocar a uma Irmã ou a alguém que conheça a história da Congregação."
+      ],
+      "scripture": "Lucas 1,38",
+      "scriptureNote": "A disponibilidade de Maria ajuda a compreender como uma resposta de fé pode abrir um caminho novo.",
+      "source": [
+        {
+          "label": "História oficial de Madre Trindade",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/madre-trindade/"
+        },
+        {
+          "label": "Origem e actualidade da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/origem-y-actualidade/"
+        }
+      ]
+    },
+    {
+      "lead": "A vida consagrada é uma forma concreta de seguir Jesus e colocar a vida ao serviço de Deus e dos outros.",
+      "body": "As Irmãs vivem a sua consagração em comunidade, alimentadas pela oração e pela relação com Jesus Cristo. A consagração envolve uma entrega que atravessa a vida quotidiana: a maneira de rezar, de viver em fraternidade, de trabalhar, de acolher e de servir. Não se reduz a uma função ou a uma roupa; é uma forma de viver a fé e a missão. Cada vocação precisa de ser conhecida e discernida com liberdade.",
+      "questions": [
+        "O que entendo por consagrar a vida a Deus?",
+        "Que perguntas tenho sobre a vida das Irmãs?",
+        "Que sinais de entrega reconheço nas pessoas que servem a comunidade?"
+      ],
+      "activity": "Conhecer uma forma de vida",
+      "steps": [
+        "Pensa numa pessoa que tenha feito da sua vida um serviço.",
+        "Identifica atitudes concretas que revelam essa entrega.",
+        "Se tiveres oportunidade, conversa com uma Irmã sobre a sua experiência vocacional."
+      ],
+      "scripture": "Marcos 3,13-15",
+      "prayer": "Senhor, ensina-me a reconhecer os diferentes caminhos de entrega e a respeitar a liberdade de cada pessoa. Ámen.",
+      "source": [
+        {
+          "label": "Espiritualidade da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/espiritualidade/"
+        }
+      ]
+    },
+    {
+      "lead": "A Eucaristia está no centro da espiritualidade da Congregação: Jesus Cristo presente, acolhido e adorado.",
+      "body": "A espiritualidade eucarística convida a permanecer com Jesus e a deixar que esse encontro transforme a vida. A adoração não termina quando se sai da capela: deve tornar-se disponibilidade, serviço, reconciliação e atenção aos outros. A Congregação apresenta a Eucaristia como fonte da sua consagração e da sua missão apostólica. A celebração eucarística e a adoração têm lugares próprios e complementares na vida cristã.",
+      "questions": [
+        "O que significa para mim acreditar na presença de Jesus na Eucaristia?",
+        "Como pode a oração transformar a minha maneira de tratar os outros?",
+        "Que atitude concreta posso levar da oração para a vida?"
+      ],
+      "activity": "Ficar com Jesus",
+      "steps": [
+        "Lê João 6,51-58 ou Lucas 24,13-35.",
+        "Guarda alguns minutos de silêncio, sem pressa de formular palavras.",
+        "Escolhe um gesto de serviço que possa nascer deste encontro."
+      ],
+      "scripture": "João 6,51-58",
+      "prayer": "Jesus Eucaristia, ensina-me a permanecer contigo e a levar para a vida o amor que recebo. Ámen.",
+      "source": [
+        {
+          "label": "Espiritualidade da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/espiritualidade/"
+        }
+      ]
+    },
+    {
+      "lead": "Maria é apresentada pela Congregação como mulher de fé, humildade, confiança e disponibilidade para Deus.",
+      "body": "Nos Evangelhos, Maria escuta, pergunta, acolhe e põe-se a caminho. A sua resposta não a afasta das necessidades dos outros: leva-a ao encontro de Isabel e acompanha Jesus até à cruz. A espiritualidade mariana da Congregação aprende com Maria a disponibilidade para o plano de Deus e o cuidado maternal na missão. Maria conduz sempre a Jesus e ensina a escutar a sua Palavra.",
+      "questions": [
+        "Que gesto de Maria mais me inspira?",
+        "Como posso aprender a escutar antes de responder?",
+        "Quem precisa hoje de uma presença atenta e cuidadosa?"
+      ],
+      "activity": "Com Maria, dizer sim",
+      "steps": [
+        "Lê Lucas 1,26-38.",
+        "Repara nas perguntas de Maria e na sua resposta.",
+        "Escolhe uma atitude de disponibilidade que possas viver hoje."
+      ],
+      "scripture": "Lucas 1,26-38",
+      "prayer": "Maria, Mãe de Deus, ensina-me a confiar, a escutar e a estar atento às necessidades de quem caminha comigo. Ámen.",
+      "source": [
+        {
+          "label": "Espiritualidade da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/espiritualidade/"
+        }
+      ]
+    },
+    {
+      "lead": "A missão apostólica da Congregação tem uma atenção especial à infância e à juventude, sobretudo às pessoas em situação de maior necessidade.",
+      "body": "A missão educativa procura acompanhar o crescimento integral das crianças e dos jovens, anunciando o Evangelho através da vida, da palavra e do serviço. A Congregação apresenta a educação como lugar privilegiado de evangelização e de construção de relações mais humanas e fraternas. A missão também se concretiza em diferentes formas de promoção social, pastoral e assistência, de acordo com as necessidades de cada realidade.",
+      "questions": [
+        "Que necessidades das crianças e dos jovens vejo à minha volta?",
+        "Como posso contribuir para que alguém se sinta acolhido e valorizado?",
+        "Que relação existe entre fé, educação e serviço?"
+      ],
+      "activity": "Olhar para quem precisa",
+      "steps": [
+        "Identifica uma necessidade real na tua escola, comunidade ou família.",
+        "Pensa numa forma segura e respeitosa de ajudar.",
+        "Se a situação ultrapassar as tuas possibilidades, procura um adulto ou instituição competente."
+      ],
+      "scripture": "Marcos 10,13-16",
+      "prayer": "Jesus, ajuda-me a reconhecer a dignidade de cada criança e de cada jovem. Ensina-me a acolher e a servir com respeito. Ámen.",
+      "source": [
+        {
+          "label": "Missão educativa",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/missao-educativa/"
+        },
+        {
+          "label": "Missão assistencial",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/missiao-assistencial/"
+        }
+      ]
+    },
+    {
+      "lead": "A vida comunitária é uma dimensão importante da consagração: as Irmãs procuram caminhar juntas na oração, no amor mútuo e na missão.",
+      "body": "Viver em comunidade significa aprender a partilhar a vida real, com diferenças, limites, alegrias e desafios. A oração e o amor mútuo ajudam a construir comunhão. A comunidade não é um lugar sem dificuldades; é um espaço onde cada pessoa é chamada a crescer, a escutar e a contribuir para o bem comum. A missão é vivida em fraternidade e em relação com as pessoas e os lugares onde as Irmãs estão presentes.",
+      "questions": [
+        "O que ajuda um grupo a viver unido?",
+        "Como posso contribuir para uma comunidade mais acolhedora?",
+        "Que diferença existe entre estar no mesmo lugar e caminhar em conjunto?"
+      ],
+      "activity": "Construir comunidade",
+      "steps": [
+        "Em grupo, cada pessoa partilha uma atitude que ajuda a convivência.",
+        "Escolham uma dificuldade comum que possam melhorar.",
+        "Assumam um gesto concreto, possível e partilhado."
+      ],
+      "scripture": "Actos 2,42-47",
+      "prayer": "Senhor, ensina-nos a escutar, a partilhar e a cuidar uns dos outros. Faz de nós uma comunidade aberta e fraterna. Ámen.",
+      "source": [
+        {
+          "label": "Origem e actualidade da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/origem-y-actualidade/"
+        }
+      ]
+    },
+    {
+      "lead": "O carisma reúne a identidade espiritual e a missão que a Congregação procura viver e transmitir.",
+      "body": "O carisma das Escravas da Santíssima Eucaristia e da Mãe de Deus integra quatro dimensões inseparáveis: consagração, Eucaristia, Maria e missão. A consagração exprime a entrega a Deus; a Eucaristia é o centro da vida espiritual; Maria inspira a confiança e a disponibilidade; a missão leva esta experiência ao serviço da infância e da juventude, especialmente da mais necessitada. O carisma torna-se visível na vida concreta das Irmãs e na colaboração de todos os que participam na missão.",
+      "questions": [
+        "Qual das quatro dimensões gostaria de compreender melhor?",
+        "Como se relacionam oração e serviço?",
+        "Que gesto pode tornar este carisma visível no meu quotidiano?"
+      ],
+      "activity": "Quatro palavras, uma missão",
+      "steps": [
+        "Escolhe uma das quatro dimensões: Consagração, Eucaristia, Maria ou Missão.",
+        "Explica com as tuas palavras o que ela significa.",
+        "Identifica uma atitude concreta que a possa expressar."
+      ],
+      "scripture": "Mateus 5,14-16",
+      "prayer": "Deus, ajuda-nos a viver com fidelidade a consagração, a encontrar em Jesus Eucaristia a nossa fonte, a aprender com Maria e a servir com alegria. Ámen.",
+      "source": [
+        {
+          "label": "Origem e actualidade da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/origem-y-actualidade/"
+        },
+        {
+          "label": "Espiritualidade da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/espiritualidade/"
+        }
+      ]
+    }
+  ],
+  "deus": [
+    {
+      "lead": "Rezar é entrar numa relação com Deus, com aquilo que somos e vivemos.",
+      "body": "A oração pode ser louvor, agradecimento, pedido, intercessão ou silêncio. Não exige palavras difíceis nem uma emoção especial. Jesus ensina os discípulos a rezar e mostra que a oração nasce de uma relação de confiança com o Pai. Podes começar por falar com Deus com simplicidade e reservar um momento para escutar.",
+      "questions": [
+        "O que me ajuda a estar diante de Deus com verdade?",
+        "Que palavras gostaria de Lhe dirigir hoje?",
+        "Que dificuldade encontro quando tento rezar?"
+      ],
+      "activity": "Uma oração simples",
+      "steps": [
+        "Faz silêncio durante um minuto.",
+        "Agradece por uma coisa concreta.",
+        "Apresenta a Deus uma preocupação e termina com o Pai-Nosso."
+      ],
+      "scripture": "Mateus 6,5-13",
+      "prayer": "Pai, recebe a minha vida como ela está hoje. Ensina-me a confiar em Ti e a rezar com simplicidade. Ámen."
+    },
+    {
+      "lead": "A Bíblia apresenta Deus que fala e chama pessoas concretas, respeitando a sua história e a sua liberdade.",
+      "body": "Deus pode fazer-Se reconhecer através da Palavra, da oração, dos acontecimentos, da comunidade e do encontro com os outros. É importante não confundir qualquer emoção ou coincidência com uma ordem divina. A escuta cristã pede tempo, discernimento, coerência com o Evangelho e diálogo com pessoas maduras na fé.",
+      "questions": [
+        "Que espaço dou à escuta e ao silêncio?",
+        "Que palavras da Bíblia me ajudam a pensar?",
+        "Com quem posso discernir uma questão importante?"
+      ],
+      "activity": "Aprender a escutar",
+      "steps": [
+        "Lê 1 Samuel 3,1-10.",
+        "Observa como Samuel precisa de ajuda para reconhecer quem o chama.",
+        "Repete em silêncio: «Fala, Senhor, que o teu servo escuta»."
+      ],
+      "scripture": "1 Samuel 3,1-10",
+      "prayer": "Senhor, dá-me um coração atento. Ajuda-me a distinguir a tua Palavra das minhas pressas e dos meus medos. Ámen."
+    },
+    {
+      "lead": "Rezar com a Palavra é ler um texto bíblico com atenção e deixar que ele ilumine a vida.",
+      "body": "A lectio divina pode ser vivida em quatro movimentos simples: leitura, meditação, oração e contemplação. Primeiro, lê o texto com atenção. Depois, pergunta o que ele diz e que palavra te toca. Responde a Deus em oração e permanece alguns instantes em silêncio. No fim, escolhe uma atitude concreta. A Bíblia deve ser lida no seu contexto e em comunhão com a Igreja.",
+      "questions": [
+        "Que palavra ou frase ficou comigo?",
+        "O que descubro sobre Deus e sobre a minha vida?",
+        "Que atitude concreta nasce desta leitura?"
+      ],
+      "activity": "Quatro passos com a Palavra",
+      "steps": [
+        "Leitura: lê Marcos 10,46-52 lentamente.",
+        "Meditação: identifica o pedido de Bartimeu e a atitude de Jesus.",
+        "Oração: fala com Jesus a partir do texto.",
+        "Contemplação e vida: guarda silêncio e escolhe um passo concreto."
+      ],
+      "scripture": "Marcos 10,46-52",
+      "prayer": "Jesus, abre os meus olhos para reconhecer a tua presença e responder ao teu amor. Ámen."
+    },
+    {
+      "lead": "A oração pode encontrar lugar nos momentos simples de cada dia.",
+      "body": "Não é necessário esperar por condições perfeitas para rezar. Um agradecimento ao acordar, uma pausa durante o dia, a leitura de um versículo ou uma oração antes de dormir podem ajudar a manter viva a relação com Deus. O importante é encontrar um ritmo realista, sem transformar a oração numa competição ou numa obrigação que provoque culpa.",
+      "questions": [
+        "Em que momento do dia consigo parar com mais facilidade?",
+        "Que forma de oração me ajuda a permanecer atento?",
+        "Que pequeno ritmo posso experimentar esta semana?"
+      ],
+      "activity": "Um ritmo possível",
+      "steps": [
+        "Escolhe um momento breve e realista do dia.",
+        "Associa-lhe uma oração simples ou um versículo.",
+        "No fim da semana, avalia se esse ritmo te ajudou e ajusta-o se necessário."
+      ],
+      "scripture": "1 Tessalonicenses 5,17-18",
+      "prayer": "Senhor, acompanha o meu dia. Ensina-me a reconhecer os teus dons e a viver com gratidão. Ámen."
+    },
+    {
+      "lead": "Ficar com Jesus é reservar tempo para a sua presença e deixar que o seu amor transforme as nossas atitudes.",
+      "body": "A adoração eucarística é um tempo de oração diante de Jesus presente na Eucaristia. Não é preciso preencher todo o silêncio com palavras. Podes permanecer, agradecer, apresentar a tua vida e escutar. O encontro com Jesus conduz ao amor concreto: serviço, perdão, justiça e cuidado. Na espiritualidade da Congregação, a Eucaristia está profundamente ligada à missão.",
+      "questions": [
+        "O que significa permanecer com Jesus?",
+        "Que atitude preciso de levar da oração para a vida?",
+        "Como posso participar com mais atenção na Eucaristia?"
+      ],
+      "activity": "Um tempo de presença",
+      "steps": [
+        "Se possível, visita uma igreja ou capela com acompanhamento adequado.",
+        "Guarda alguns minutos de silêncio diante do Santíssimo Sacramento.",
+        "Termina escolhendo um gesto de amor concreto para viver."
+      ],
+      "scripture": "João 15,9-17",
+      "prayer": "Jesus, fica comigo e ensina-me a permanecer no teu amor. Que a oração se torne serviço e cuidado. Ámen."
+    },
+    {
+      "lead": "Maria ensina-nos a escutar a Palavra, a confiar e a estar atentos às necessidades dos outros.",
+      "body": "O «sim» de Maria nasce de uma escuta e de uma confiança que não eliminam as perguntas. Depois do anúncio do anjo, Maria põe-se a caminho para visitar Isabel. Em Caná, convida os servidores a fazer o que Jesus disser. A devoção mariana cristã conduz a Jesus e ajuda a viver a fé com disponibilidade e cuidado.",
+      "questions": [
+        "O que me ensina a resposta de Maria?",
+        "Como posso estar atento às necessidades dos outros?",
+        "Que palavra de Maria gostaria de guardar?"
+      ],
+      "activity": "Com Maria, caminhar",
+      "steps": [
+        "Lê Lucas 1,26-45.",
+        "Observa a resposta de Maria e a sua visita a Isabel.",
+        "Escolhe uma pessoa a quem possas oferecer presença ou ajuda."
+      ],
+      "scripture": "Lucas 1,26-45",
+      "prayer": "Maria, Mãe de Deus, acompanha-me no caminho da fé. Ensina-me a escutar e a servir com confiança. Ámen."
+    },
+    {
+      "lead": "O silêncio pode ajudar-nos a reconhecer o que se passa dentro de nós e a abrir espaço à presença de Deus.",
+      "body": "O silêncio cristão não é fuga das pessoas nem desprezo pela realidade. É uma pausa para escutar melhor, organizar o coração e acolher a Palavra. Nem sempre será fácil ficar em silêncio; a distracção faz parte da experiência. Podes começar com pouco tempo e sem te julgares. Se o silêncio despertar sofrimento ou ansiedade, procura um ambiente seguro e apoio de alguém de confiança.",
+      "questions": [
+        "O que acontece quando faço silêncio?",
+        "Que ruídos ou preocupações ocupam a minha atenção?",
+        "Como posso criar um momento de recolhimento no meu dia?"
+      ],
+      "activity": "Três minutos de silêncio",
+      "steps": [
+        "Escolhe um lugar tranquilo e seguro.",
+        "Lê lentamente o Salmo 46,11.",
+        "Permanece em silêncio durante três minutos e termina com uma oração breve."
+      ],
+      "scripture": "Salmo 46,11",
+      "prayer": "Senhor, acalma o meu coração e ajuda-me a escutar sem medo. Que o silêncio me aproxime de Ti e dos outros. Ámen."
+    }
+  ],
+  "caminha": [
+    {
+      "lead": "A história da Congregação continua a ser vivida por mulheres que procuram seguir Jesus e servir a Igreja.",
+      "body": "A Congregação nasceu em Granada em 1925 e foi crescendo em diferentes países e contextos. A sua história não se resume às datas: é feita de comunidades, pessoas, oração, educação e missão. Para conhecer a realidade actual, consulta as informações e notícias publicadas pela própria Congregação, que podem ser actualizadas ao longo do tempo. Em Cabo Verde, a página oficial de contactos apresenta a Comunidade Santa Maria de Miraflores, em Santiago/Praia, e a Comunidade Nossa Senhora de Fátima, na ilha do Maio. Como os contactos e a organização das comunidades podem mudar, consulta sempre a página institucional antes de uma visita.",
+      "questions": [
+        "Que aspecto da história gostaria de conhecer melhor?",
+        "Que perguntas faria a uma Irmã sobre a sua missão?",
+        "Como pode uma história antiga continuar a inspirar o presente?"
+      ],
+      "activity": "Continuar a conhecer",
+      "steps": [
+        "Visita o sítio oficial da Congregação.",
+        "Escolhe uma notícia ou testemunho actual.",
+        "Regista uma ideia que gostarias de aprofundar numa conversa."
+      ],
+      "scripture": "Hebreus 12,1-2",
+      "source": [
+        {
+          "label": "Sítio oficial da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/"
+        },
+        {
+          "label": "Origem e actualidade",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/origem-y-actualidade/"
+        },
+        {
+          "label": "Comunidades e contactos oficiais (inclui Cabo Verde)",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/contato/"
+        }
+      ]
+    },
+    {
+      "lead": "É normal ter perguntas sobre a vida das Irmãs, a Eucaristia, a missão e a vocação.",
+      "body": "Podes perguntar como nasce uma vocação, como se vive em comunidade, qual é o lugar da oração, como se prepara uma missão ou que formação é necessária. Não precisas de conhecer todas as respostas antes de conversar. Uma pergunta respeitosa pode abrir um diálogo. As informações concretas sobre etapas formativas e critérios vocacionais devem ser dadas pelas responsáveis da Congregação.",
+      "questions": [
+        "Que pergunta tenho receio de fazer?",
+        "O que gostaria de compreender melhor sobre a vida consagrada?",
+        "Como posso escutar uma resposta diferente daquilo que imaginava?"
+      ],
+      "activity": "A minha pergunta",
+      "steps": [
+        "Escreve uma pergunta clara e respeitosa.",
+        "Pensa se a resposta exige informação oficial ou um testemunho pessoal.",
+        "Procura um canal institucional para a colocar."
+      ],
+      "scripture": "Lucas 1,34-38",
+      "source": [
+        {
+          "label": "Contacto oficial da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/contato/"
+        }
+      ]
+    },
+    {
+      "lead": "A vida de uma comunidade religiosa integra oração, vida fraterna e missão, embora os ritmos concretos variem conforme a comunidade.",
+      "body": "Não existe um único horário que represente todas as casas. A oração comunitária, a Eucaristia, a adoração, o trabalho apostólico, a formação, as tarefas quotidianas e o descanso fazem parte da vida consagrada, organizados de acordo com a missão e as necessidades locais. Para conhecer um dia concreto, o melhor é escutar uma Irmã da comunidade que se pretende visitar.",
+      "questions": [
+        "Que dimensão da vida comunitária gostaria de conhecer?",
+        "Que perguntas faria sobre a organização do dia?",
+        "O que imagino que seja mais exigente numa vida partilhada?"
+      ],
+      "activity": "Conhecer através do diálogo",
+      "steps": [
+        "Escolhe uma dimensão: oração, comunidade ou missão.",
+        "Prepara duas perguntas para uma Irmã.",
+        "Escuta a resposta sem comparar comunidades diferentes."
+      ],
+      "scripture": "Actos 2,42-47",
+      "source": [
+        {
+          "label": "Espiritualidade da Congregação",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/espiritualidade/"
+        }
+      ]
+    },
+    {
+      "lead": "Podes aproximar-te da missão da Congregação através do conhecimento, da oração, da colaboração e do serviço.",
+      "body": "A participação não exige que escolhas a vida consagrada. Existem diferentes formas de colaborar, de acordo com a realidade local e com as orientações da comunidade: participar em actividades educativas ou pastorais, apoiar iniciativas solidárias, rezar pela missão e construir relações de respeito. As oportunidades concretas devem ser confirmadas directamente com a comunidade responsável.",
+      "questions": [
+        "Que necessidade da minha comunidade gostaria de ajudar a responder?",
+        "Que capacidades posso colocar ao serviço?",
+        "Como posso colaborar respeitando os limites e as orientações de quem acompanha a actividade?"
+      ],
+      "activity": "Um gesto de colaboração",
+      "steps": [
+        "Identifica uma iniciativa ou necessidade concreta.",
+        "Pergunta à comunidade responsável como podes colaborar de forma adequada.",
+        "Assume apenas um compromisso que consigas cumprir."
+      ],
+      "scripture": "1 Pedro 4,10",
+      "source": [
+        {
+          "label": "Missão educativa",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/missao-educativa/"
+        }
+      ]
+    },
+    {
+      "lead": "Uma conversa pode ajudar a esclarecer dúvidas e a conhecer melhor a Congregação, sem pressão para tomar decisões.",
+      "body": "Se desejas conversar, procura uma Irmã ou utiliza os contactos institucionais publicados pela Congregação. Podes falar sobre a tua história, as tuas perguntas, a oração, a vida consagrada ou a missão. A conversa deve respeitar a tua liberdade e a tua privacidade. Esta aplicação não recebe nem monitoriza mensagens privadas; por isso, não coloques aqui dados pessoais ou relatos urgentes.",
+      "questions": [
+        "Sobre que assunto gostaria de conversar?",
+        "Que pessoa ou canal institucional me transmite confiança?",
+        "O que preciso de saber antes de partilhar algo pessoal?"
+      ],
+      "activity": "Preparar uma conversa",
+      "steps": [
+        "Escreve a pergunta que gostarias de colocar.",
+        "Escolhe um canal oficial ou uma conversa presencial acompanhada.",
+        "Não partilhes palavras-passe, moradas ou informações sensíveis nesta aplicação."
+      ],
+      "scripture": "Eclesiastes 4,9-10",
+      "source": [
+        {
+          "label": "Contactos oficiais",
+          "url": "https://www.esclavasdelaeucaristia.org/pt/contato/"
+        }
+      ]
+    },
+    {
+      "lead": "O caminho continua para além desta aplicação: na vida, nas relações, na oração e nas escolhas de cada dia.",
+      "body": "Podes regressar às actividades, conversar com pessoas de confiança, participar na comunidade cristã e continuar a conhecer diferentes formas de vocação. Não tens de chegar a uma conclusão imediata. Guarda aquilo que te ajudou, revê as perguntas que permanecem e dá o próximo passo com liberdade. O acompanhamento vocacional é uma relação real e pessoal; não é substituído por um jogo ou por uma aplicação.",
+      "questions": [
+        "Que ideia levo comigo desta experiência?",
+        "Que pergunta continua aberta?",
+        "Qual é o próximo passo que posso dar sem pressa?"
+      ],
+      "activity": "Um caminho que continua",
+      "steps": [
+        "Escolhe uma descoberta que gostarias de guardar.",
+        "Partilha-a, se quiseres, com alguém de confiança.",
+        "Define um passo concreto para os próximos dias."
+      ],
+      "scripture": "Filipenses 1,6",
+      "prayer": "Senhor, obrigado pelo caminho percorrido. Acompanha os passos que ainda vou dar e ajuda-me a caminhar com liberdade, esperança e responsabilidade. Ámen."
+    }
+  ]
+}
