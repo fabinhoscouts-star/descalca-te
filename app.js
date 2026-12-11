@@ -1,4 +1,4 @@
-const APP_VERSION = "1.0.0-rc2";
+const APP_VERSION = "1.0.0-rc3";
 function safeParseStored(key, fallback) {
  try { const raw=storageGet(key); return raw===null||raw===undefined||raw===""?fallback:JSON.parse(raw); }
  catch(error) { return fallback; }
