@@ -18,6 +18,8 @@
 - [ ] Avaliar requisitos legais de Cabo Verde e, quando aplicável, RGPD.
 
 ## Tecnologia e segurança
+- [x] Corrigir no código os caminhos das imagens, ícones e fontes para corresponderem à organização actual do repositório.
+- [ ] Confirmar em navegador que todos os recursos corrigidos carregam sem erros.
 - [ ] Decidir se a primeira publicação continuará sem contas e sem sincronização.
 - [ ] Se existir área administrativa remota, implementar servidor, autenticação, autorização, registos e gestão segura; não usar palavra-passe local como substituto.
 - [ ] Configurar domínio e HTTPS.
