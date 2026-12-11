@@ -19,13 +19,13 @@
   ],
   "icons": [
     {
-      "src": "assets/icons/emblema-192.png",
+      "src": "./emblema-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/icons/emblema-512.png",
+      "src": "./emblema-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
